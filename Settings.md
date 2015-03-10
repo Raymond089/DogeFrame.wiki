@@ -11,6 +11,7 @@ There are several settings you can adjust to fit your project:
 * "db_server"        The Database IP-address
 * "db_username"	   The username to be used to connect to the database
 * "db_password"      The password to be used to connect to the database
+* "db_port"          The port used to connect to the MySQL Database
 * "db_database"      The name of the database to be selected
 * "db_userTable"     The name of the table containing the user informatiob
 * "db_userIdColumn"  The name of the column in the userTable containing the user ID
